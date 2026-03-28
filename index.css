@@ -1,0 +1,26 @@
+input{
+    padding: 8px;
+    border-radius: 8px;
+    margin-left: 25px;
+}
+#username{
+    margin-top: 25px;
+}
+div{
+   align-items: center;
+    justify-content: center;
+    width: 250px;
+    height: 200px;
+     background-color:rgb(198, 198, 238);
+    border-radius: 6px;
+    margin: auto;
+    margin-top: 100px;
+}
+button{
+   margin-left: 100px;
+}
+body{
+ background-color:rgb(255, 255, 255);
+}
+
+
