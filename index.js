@@ -5,9 +5,9 @@ let show = document.querySelector("#show")
 
 let butn = document.querySelector("#butn")
 
-
+butn.style.display="none"
 btn.addEventListener("click", () => {
-    
+  butn.style.display="block"  
     console.log("clicked"); 
 
     let user = userName.value;
